@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
 	<name>Drone Core Fuel Tank</name>
-	<author>DroneCoreFuelTank</author>
+	<author>Avalakh</author>
 	<packageId>DroneCoreFuelTank.Mod</packageId>
 	<description>Добавляет бак для топлива в droneCore, который можно использовать для запуска корабля, когда не хватает основного топлива.</description>
 	<supportedVersions>
